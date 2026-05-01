@@ -21,10 +21,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/synthetic-data-lineage.git"
+    "url": "https://github.com/sdevkota/synthetic-data-lineage.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/synthetic-data-lineage/issues"
+    "url": "https://github.com/sdevkota/synthetic-data-lineage/issues"
   },
-  "homepage": "https://YOUR_GITHUB_USERNAME.github.io/synthetic-data-lineage/"
+  "homepage": "https://sdevkota.github.io/synthetic-data-lineage/"
 }
