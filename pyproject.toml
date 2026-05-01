@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-data-lineage"
+version = "2.0.0"
+description = "Trace synthetic data back to generation policy, source class, and contamination risk."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Synthetic Data Lineage contributors" }]
+keywords = ["ai", "agents", "governance", "safety", "open-source"]
+
+[project.scripts]
+"synthetic-data-lineage" = "synthetic_data_lineage.cli:main"
+
+[project.urls]
+Homepage = "https://sdevkota.github.io/synthetic-data-lineage/"
+Repository = "https://github.com/sdevkota/synthetic-data-lineage"
+Issues = "https://github.com/sdevkota/synthetic-data-lineage/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
