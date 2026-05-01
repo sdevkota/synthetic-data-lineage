@@ -1,0 +1,30 @@
+{
+  "name": "@open-ai-civic/synthetic-data-lineage",
+  "version": "1.0.0",
+  "description": "Trace synthetic data back to generation policy, source class, and contamination risk. Synthetic data is often treated as clean by default, even when it can memorize source data, launder licensing problems, or contaminate evals.",
+  "license": "MIT",
+  "private": false,
+  "bin": {
+    "synthetic-data-lineage": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node test/smoke.js"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "open-source",
+    "governance",
+    "safety",
+    "synthetic-data-lineage"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/synthetic-data-lineage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/synthetic-data-lineage/issues"
+  },
+  "homepage": "https://YOUR_GITHUB_USERNAME.github.io/synthetic-data-lineage/"
+}
